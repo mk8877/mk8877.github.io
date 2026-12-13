@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mk8877.github.io/sitemap.xml
